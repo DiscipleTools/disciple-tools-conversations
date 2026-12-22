@@ -2,25 +2,25 @@
 # This file is distributed under the same license as the Disciple.Tools - Conversations plugin.
 msgid ""
 msgstr ""
-"Project-Id-Version: Disciple.Tools - Conversations 0.1.4\n"
-"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-conversations\n"
-"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
-"Language-Team: LANGUAGE <LL@li.org>\n"
-"MIME-Version: 1.0\n"
-"Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-11-19T15:40:57+00:00\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"MIME-Version: 1.0\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"X-Generator: WP-CLI 2.12.0\n"
+"POT-Creation-Date: 2026-12-22T12:36:09+00:00\n"
+"Project-Id-Version: Disciple.Tools - Conversations 0.1.5\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/disciple-tools-conversations\n"
 "X-Domain: disciple-tools-conversations\n"
+"X-Generator: WP-CLI 3.0.1\n"
 
 #. Plugin Name of the plugin
-#: disciple-tools-conversations.php
+#: disciple-tools-conversations.php:3
 msgid "Disciple.Tools - Conversations"
 msgstr ""
 
 #. Description of the plugin
-#: disciple-tools-conversations.php
+#: disciple-tools-conversations.php:5
 msgid "Track conversations that happen with your contacts."
 msgstr ""
 
