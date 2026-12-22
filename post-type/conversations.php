@@ -436,7 +436,7 @@ class Disciple_Tools_Conversations_Base extends DT_Module_Base {
                 $fields['name'] = strtolower( $name );
             }
             //remove name whitespace
-            $fields['name'] = preg_replace( '/\s+/', '', $fields['name'] );
+            $fields['name'] = preg_replace( '/\s+/', '', $fields['name'] ?? '' );
         }
         return $fields;
     }

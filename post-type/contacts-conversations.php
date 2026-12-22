@@ -73,21 +73,22 @@ class Disciple_Tools_Contacts_Conversations extends DT_Module_Base {
                 continue;
             }
             foreach ( $values as $com_value ){
+                $com_handle = $com_value['value'] ?? '';
                 $conv_title = '';
                 $conv_type = '';
                 $conv_channels = [];
                 if ( $key === 'contact_email' ){
-                    $conv_title = DT_Conversations_API::validate_and_format_email( $com_value['value'] );
+                    $conv_title = DT_Conversations_API::validate_and_format_email( $com_handle );
                     $conv_type = 'email';
                 } else if ( $key === 'contact_phone' ){
-                    $conv_title = DT_Conversations_API::validate_and_format_phone( $com_value['value'] );
+                    $conv_title = DT_Conversations_API::validate_and_format_phone( $com_handle );
                     $conv_type = 'phone';
                 } else if ( $key === 'contact_facebook' ){
-                    $conv_title = $com_value['value'];
+                    $conv_title = $com_handle;
                     $conv_type = 'facebook';
                 }
                 //this conversation is already created
-                if ( in_array( $com_value['value'], DT_Conversations_API::array_key_values( $contact['conversations'] ?? [], 'post_title' ), true ) ){
+                if ( in_array( $com_handle, DT_Conversations_API::array_key_values( $contact['conversations'] ?? [], 'post_title' ), true ) ){
                     continue;
                 }
                 if ( empty( $conv_title ) || empty( $conv_type ) ){
